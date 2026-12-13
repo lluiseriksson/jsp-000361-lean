@@ -74,9 +74,10 @@ Expected axiom output of `Check.lean`:
 ```
 'JSP000361.erdos_444' depends on axioms: [propext, Classical.choice, Quot.sound]
 'JSP000361.unbounded_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000361.Bridge.erdos_444_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-`Check.lean` also restates the theorem against Mathlib only, with `divisorCount` unfolded.
+`JSP000361/Bridge.lean` restates the theorem against Mathlib only, with `divisorCount` unfolded.
 The sources contain no `sorry`, `admit`, `native_decide`, custom axioms or `set_option`.
 
 ## Attribution
